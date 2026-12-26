@@ -1,0 +1,29 @@
+{
+  "name": "meustreaming",
+  "productName": "MeuStreaming",
+  "version": "1.0.0",
+  "description": "Streaming da sua pasta de videos",
+  "author": "Camargo",
+  "main": "main.js",
+  "scripts": {
+    "start": "electron .",
+    "build": "electron-builder --win --publish never"
+  },
+  "build": {
+    "appId": "io.github.default138.meustreaming",
+    "files": [
+      "main.js",
+      "index.html"
+    ],
+    "win": {
+      "target": "portable"
+    },
+    "portable": {
+      "artifactName": "MeuStreaming.${ext}"
+    }
+  },
+  "devDependencies": {
+    "electron": "^45.8.2",
+    "electron-builder": "^26.18.0"
+  }
+}
